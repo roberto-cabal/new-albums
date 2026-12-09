@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:54:05.097Z",
+ "updatedAt": "2026-12-09T21:16:40.866Z",
  "sources": [
   {
    "id": "needledrop",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": null,
    "count": 62,
-   "checkedAt": "2026-12-09T05:54:05.097Z"
+   "checkedAt": "2026-12-09T21:16:40.866Z"
   },
   {
    "id": "pitchfork",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": null,
    "count": 30,
-   "checkedAt": "2026-12-09T05:54:05.097Z"
+   "checkedAt": "2026-12-09T21:16:40.866Z"
   },
   {
    "id": "stereogum",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": null,
    "count": 39,
-   "checkedAt": "2026-12-09T05:54:05.097Z"
+   "checkedAt": "2026-12-09T21:16:40.866Z"
   },
   {
    "id": "quietus",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "count": 32,
-   "checkedAt": "2026-12-09T05:54:05.097Z"
+   "checkedAt": "2026-12-09T21:16:40.866Z"
   }
  ],
  "albums": [
