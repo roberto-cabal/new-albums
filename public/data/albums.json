@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:42:15.595Z",
+ "updatedAt": "2026-12-09T05:54:05.097Z",
  "sources": [
   {
    "id": "needledrop",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": null,
    "count": 62,
-   "checkedAt": "2026-12-08T18:42:15.595Z"
+   "checkedAt": "2026-12-09T05:54:05.097Z"
   },
   {
    "id": "pitchfork",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": null,
    "count": 30,
-   "checkedAt": "2026-12-08T18:42:15.595Z"
+   "checkedAt": "2026-12-09T05:54:05.097Z"
   },
   {
    "id": "stereogum",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": null,
    "count": 39,
-   "checkedAt": "2026-12-08T18:42:15.595Z"
+   "checkedAt": "2026-12-09T05:54:05.097Z"
   },
   {
    "id": "quietus",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "count": 32,
-   "checkedAt": "2026-12-08T18:42:15.595Z"
+   "checkedAt": "2026-12-09T05:54:05.097Z"
   }
  ],
  "albums": [
@@ -162,12 +162,16 @@
     "bandcamp": {
      "url": "https://bandcamp.com/search?q=King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Entropy&item_type=a",
      "exact": false
+    },
+    "deezer": {
+     "url": "https://www.deezer.com/album/1160298501",
+     "exact": true
     }
    },
    "releaseDate": "2026-12-04",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-02T02:55:21.383Z",
-   "spotifyCheckedAt": "2026-12-02T02:55:21.383Z",
+   "linksCheckedAt": "2026-12-09T05:54:05.097Z",
+   "spotifyCheckedAt": "2026-12-09T05:54:05.097Z",
    "addedAt": "2026-12-01T16:55:51.000Z",
    "lastPickAt": "2026-12-01T16:55:51.000Z"
   },
