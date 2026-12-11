@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:48:51.380Z",
+ "updatedAt": "2026-12-11T05:57:05.764Z",
  "sources": [
   {
    "id": "needledrop",
@@ -8,8 +8,8 @@
    "homepage": "https://theneedledrop.com/loved-list/2026/",
    "ok": true,
    "error": null,
-   "count": 62,
-   "checkedAt": "2026-12-10T09:48:51.380Z"
+   "count": 63,
+   "checkedAt": "2026-12-11T05:57:05.764Z"
   },
   {
    "id": "pitchfork",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": null,
    "count": 30,
-   "checkedAt": "2026-12-10T09:48:51.380Z"
+   "checkedAt": "2026-12-11T05:57:05.764Z"
   },
   {
    "id": "stereogum",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": null,
    "count": 39,
-   "checkedAt": "2026-12-10T09:48:51.380Z"
+   "checkedAt": "2026-12-11T05:57:05.764Z"
   },
   {
    "id": "quietus",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "count": 32,
-   "checkedAt": "2026-12-10T09:48:51.380Z"
+   "checkedAt": "2026-12-11T05:57:05.764Z"
   }
  ],
  "albums": [
@@ -703,8 +703,8 @@
    },
    "releaseDate": "2026-11-06",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-04T04:29:42.148Z",
-   "spotifyCheckedAt": "2026-12-04T04:29:42.148Z",
+   "linksCheckedAt": "2026-12-11T05:57:05.764Z",
+   "spotifyCheckedAt": "2026-12-11T05:57:05.764Z",
    "addedAt": "2026-11-05T06:00:00.000Z",
    "lastPickAt": "2026-11-05T06:00:00.000Z"
   },
@@ -811,7 +811,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://erstwhilerecords.bandcamp.com/album/the-professional",
-     "rank": 4
+     "rank": 5
     }
    ],
    "cover": null,
@@ -851,7 +851,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://janeremover.bandcamp.com/album/status-update-music",
-     "rank": 5
+     "rank": 6
     }
    ],
    "cover": null,
@@ -1037,6 +1037,16 @@
      "note": "An album-length EP by the 20-year-old producer is a dizzying and boundless collage of collages, using free-jazz logic and digital overload to chart new emotional terrain.",
      "listenUrl": null,
      "rank": 4
+    },
+    {
+     "source": "needledrop",
+     "curator": "austen",
+     "url": "https://theneedledrop.com/loved-list/2026/",
+     "date": null,
+     "score": null,
+     "note": "Loved List de austen",
+     "listenUrl": "https://officialauthks.bandcamp.com/album/cantu-of-the-sower",
+     "rank": 3
     }
    ],
    "cover": "https://media.pitchfork.com/photos/6adb85c8eb79c260502e90fb/1:1/w_768,c_limit/heavensouls%20Cantu%20of%20the%20sower.jpg",
@@ -1712,7 +1722,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://swans.bandcamp.com/album/newly-sentient-being",
-     "rank": 3
+     "rank": 4
     }
    ],
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/67/61/85676142-ad0f-ae20-885c-cd7365aba950/658457060964_cover.jpg/600x600bb.jpg",
@@ -5487,7 +5497,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://kaatayra.bandcamp.com/album/caminhos-de-gua",
-     "rank": 6
+     "rank": 7
     }
    ],
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/f1/a4/94f1a4b8-61cc-f049-c8a5-b005bdc42216/7333583275293.jpg/600x600bb.jpg",
@@ -6237,7 +6247,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://underscores.bandcamp.com/album/u",
-     "rank": 7
+     "rank": 8
     }
    ],
    "cover": "https://cdn-images.dzcdn.net/images/cover/2b7ebf336f61c1aca52c0bfec0a4b30e/1000x1000-000000-80-0-0.jpg",
@@ -6913,7 +6923,7 @@
      "score": null,
      "note": "Loved List de austen",
      "listenUrl": "https://injuryreserve.bandcamp.com/album/my-ghosts-go-ghost",
-     "rank": 8
+     "rank": 9
     }
    ],
    "cover": "https://cdn-images.dzcdn.net/images/cover/d3bcfd14e834207f8aa86ef8e63607a2/1000x1000-000000-80-0-0.jpg",
