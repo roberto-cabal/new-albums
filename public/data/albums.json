@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:44:04.460Z",
+ "updatedAt": "2026-12-18T09:48:06.006Z",
  "sources": [
   {
    "id": "needledrop",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": null,
    "count": 63,
-   "checkedAt": "2026-12-18T00:44:04.460Z"
+   "checkedAt": "2026-12-18T09:48:06.006Z"
   },
   {
    "id": "pitchfork",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": null,
    "count": 30,
-   "checkedAt": "2026-12-18T00:44:04.460Z"
+   "checkedAt": "2026-12-18T09:48:06.006Z"
   },
   {
    "id": "stereogum",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": null,
    "count": 39,
-   "checkedAt": "2026-12-18T00:44:04.460Z"
+   "checkedAt": "2026-12-18T09:48:06.006Z"
   },
   {
    "id": "quietus",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "count": 32,
-   "checkedAt": "2026-12-18T00:44:04.460Z"
+   "checkedAt": "2026-12-18T09:48:06.006Z"
   }
  ],
  "albums": [
@@ -748,8 +748,8 @@
    },
    "releaseDate": "2026-11-06",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-11T05:57:05.764Z",
-   "spotifyCheckedAt": "2026-12-11T05:57:05.764Z",
+   "linksCheckedAt": "2026-12-18T09:48:06.006Z",
+   "spotifyCheckedAt": "2026-12-18T09:48:06.006Z",
    "addedAt": "2026-11-05T06:00:00.000Z",
    "lastPickAt": "2026-11-05T06:00:00.000Z"
   },
