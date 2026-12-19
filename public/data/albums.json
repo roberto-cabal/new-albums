@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:26:52.864Z",
+ "updatedAt": "2026-12-19T19:08:53.063Z",
  "sources": [
   {
    "id": "needledrop",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": null,
    "count": 63,
-   "checkedAt": "2026-12-19T12:26:52.864Z"
+   "checkedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "pitchfork",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": null,
    "count": 30,
-   "checkedAt": "2026-12-19T12:26:52.864Z"
+   "checkedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "stereogum",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": null,
    "count": 39,
-   "checkedAt": "2026-12-19T12:26:52.864Z"
+   "checkedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "quietus",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": null,
    "count": 32,
-   "checkedAt": "2026-12-19T12:26:52.864Z"
+   "checkedAt": "2026-12-19T19:08:53.063Z"
   }
  ],
  "albums": [
@@ -879,8 +879,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "leroy::status-update-music",
@@ -919,8 +919,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "piss::you-made-me-skin-on-linen",
@@ -2411,10 +2411,10 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
    "addedAt": "2026-09-17T05:41:00.000Z",
    "lastPickAt": "2026-09-17T05:41:00.000Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "slow-pulp::melodie",
@@ -3113,10 +3113,10 @@
    },
    "releaseDate": "2026-08-25",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
    "addedAt": "2026-08-20T05:30:00.000Z",
    "lastPickAt": "2026-08-20T05:30:00.000Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "twisted-teens::florida-water-blues",
@@ -3747,8 +3747,8 @@
    },
    "releaseDate": "2026-10-19",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "nia-archives::emotional-junglist",
@@ -3930,8 +3930,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "nick-hakim::i-can-see",
@@ -4016,10 +4016,10 @@
    },
    "releaseDate": "2026-07-17",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
    "addedAt": "2026-07-16T08:42:26.000Z",
    "lastPickAt": "2026-07-16T08:42:26.000Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "quicksand::bring-on-the-psychics",
@@ -4436,10 +4436,10 @@
    },
    "releaseDate": "2026-06-26",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
    "addedAt": "2026-06-25T07:54:07.000Z",
    "lastPickAt": "2026-06-25T07:54:07.000Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "tasha::you-are-spring",
@@ -5611,10 +5611,10 @@
    },
    "releaseDate": "2026-04-24",
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
    "addedAt": "2026-04-23T08:02:58.000Z",
    "lastPickAt": "2026-04-23T08:02:58.000Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "starker::living-type-dangerous-vol-1",
@@ -5654,8 +5654,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "carla-dal-forno::confession",
@@ -6048,8 +6048,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "sunn-o::sunn-o",
@@ -6667,8 +6667,8 @@
    },
    "releaseDate": null,
    "linksComplete": false,
-   "linksCheckedAt": "2026-12-12T14:53:45.745Z",
-   "spotifyCheckedAt": "2026-12-12T14:53:45.745Z"
+   "linksCheckedAt": "2026-12-19T19:08:53.063Z",
+   "spotifyCheckedAt": "2026-12-19T19:08:53.063Z"
   },
   {
    "id": "jill-scott::to-whom-this-may-concern",
